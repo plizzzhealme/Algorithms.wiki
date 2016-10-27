@@ -1,3 +1,1 @@
-daddasd
-asdasd
-asdas
+[[Кодировка]]
